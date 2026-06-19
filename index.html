@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Windows 12 Simulator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="desktop">
+      <div class="wallpaper">
+        <div class="ambient ambient-a"></div>
+        <div class="ambient ambient-b"></div>
+      </div>
+
+      <div class="desktop-icons">
+        <button class="desktop-icon" data-app="explorer">
+          <span class="icon-folder"></span>
+          <span>Files</span>
+        </button>
+        <button class="desktop-icon" data-app="gallery">
+          <span class="icon-photo"></span>
+          <span>Gallery</span>
+        </button>
+        <button class="desktop-icon" data-app="settings">
+          <span class="icon-gear"></span>
+          <span>Settings</span>
+        </button>
+        <button class="desktop-icon" data-app="notes">
+          <span class="icon-notes"></span>
+          <span>Notes</span>
+        </button>
+      </div>
+
+      <div class="desktop-widget glass-panel">
+        <div>
+          <p class="eyebrow">Today</p>
+          <h3>Rainy Morning</h3>
+        </div>
+        <div class="widget-weather">24°</div>
+      </div>
+
+      <div class="window-layer"></div>
+
+      <div class="start-menu hidden">
+        <div class="start-header">
+          <div>
+            <p class="eyebrow">Pinned</p>
+            <h3>Windows 12</h3>
+          </div>
+          <button class="profile-pill">JP</button>
+        </div>
+        <div class="start-search">
+          <span>⌕</span>
+          <input type="text" value="Search apps and settings" />
+        </div>
+        <div class="start-grid">
+          <button class="start-app" data-app="settings">⚙</button>
+          <button class="start-app" data-app="explorer">📁</button>
+          <button class="start-app" data-app="gallery">🖼</button>
+          <button class="start-app" data-app="terminal">⌘</button>
+          <button class="start-app" data-app="notes">✎</button>
+          <button class="start-app" data-app="music">♫</button>
+        </div>
+        <div class="start-footer">
+          <span>Recommended</span>
+          <button>More</button>
+        </div>
+      </div>
+
+      <div class="taskbar glass-panel">
+        <button class="start-button" id="startButton">
+          <span></span>
+        </button>
+        <div class="taskbar-search">⌕</div>
+        <div class="taskbar-apps">
+          <button class="taskbar-item active" data-app="terminal">⌘</button>
+          <button class="taskbar-item" data-app="explorer">📁</button>
+          <button class="taskbar-item" data-app="gallery">🖼</button>
+          <button class="taskbar-item" data-app="settings">⚙</button>
+        </div>
+        <div class="taskbar-right">
+          <span>ENG</span>
+          <span>🔊</span>
+          <span id="clock">10:24</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
